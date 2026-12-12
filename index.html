@@ -243,8 +243,10 @@ footer a{color:rgba(255,255,255,.8)}
      ====================================================================== -->
 <script>
 window.STORE = {
-  INR: { price: "₹499", laterPrice: "₹799", checkout: "REPLACE_WITH_INDIA_CHECKOUT_LINK", note: "One-time payment · UPI, cards & netbanking" },
-  USD: { price: "$19",  laterPrice: "$29",  checkout: "REPLACE_WITH_INTERNATIONAL_CHECKOUT_LINK", note: "One-time payment · Cards & PayPal" },
+  // TEMPORARY: until the Instamojo ₹499 UPI link exists, Indian visitors also use the Gumroad ($19) checkout.
+  // When you have it, restore: INR: { price: "₹499", laterPrice: "₹799", checkout: "<instamojo link>", note: "One-time payment · UPI, cards & netbanking" },
+  INR: { price: "$19", laterPrice: "$29", checkout: "https://profitpro8.gumroad.com/l/jnrryk", note: "One-time payment · Cards & PayPal · UPI checkout coming soon" },
+  USD: { price: "$19",  laterPrice: "$29",  checkout: "https://profitpro8.gumroad.com/l/jnrryk", note: "One-time payment · Cards & PayPal" },
   refundDays: 14
 };
 </script>
